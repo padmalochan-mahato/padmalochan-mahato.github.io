@@ -15,32 +15,42 @@
   h2 { font-size: 1.2rem; margin: 2rem 0 0.75rem; }
   p.intro { margin: 0 0 1.5rem; }
   ul.files { list-style: none; margin: 0; padding: 0; }
-  ul.files li { margin: 0 0 1rem; }
+  ul.files li { margin: 0 0 1.25rem; }
   ul.files li.empty p { margin: 0; font-size: 1.05rem; }
   a.file {
     display: block; padding: 1.15rem 1.25rem; border: 2px solid #111111;
-    border-radius: 0.6rem; color: #111111; text-decoration: none;
-    font-size: 1.1rem; font-weight: 600;
+    border-radius: 0.7rem; color: #111111; text-decoration: none;
   }
-  a.file:focus, a.file:hover { background: #f0f0f0; outline: 3px solid #005fcc; }
-  .meta { display: block; font-size: 0.95rem; font-weight: 400; margin-top: 0.4rem; }
+  a.file:focus { outline: 3px solid #005fcc; outline-offset: 2px; background: #f0f0f0; }
+  .name { display: block; font-size: 1.15rem; font-weight: 700; word-break: break-word; }
+  .meta { display: block; font-size: 0.95rem; margin-top: 0.3rem; }
+  .btn {
+    display: block; margin-top: 0.9rem; padding: 0.85rem 1rem; text-align: center;
+    background: #111111; color: #ffffff; border-radius: 0.5rem;
+    font-size: 1.1rem; font-weight: 700;
+  }
   footer { margin-top: 3rem; font-size: 0.95rem; border-top: 1px solid #cccccc; padding-top: 1rem; }
 </style>
 </head>
 <body>
 <h1>আমার ফাইলগুলো</h1>
-<p class="intro">ফাইলের নামের উপর ট্যাপ করলেই ডাউনলোড শুরু হয়ে যাবে। আলাদা কোনো বোতাম চাপতে হবে না।</p>
+<p class="intro">ফাইলের নামের উপর বা ডাউনলোড বোতামের উপর ট্যাপ করলেই ডাউনলোড শুরু হয়ে যাবে।</p>
 
 <h2>ডাউনলোড</h2>
 <ul class="files">
-  <li class="empty">
-    <p>এখনো কোনো ফাইল যোগ করা হয়নি। ফাইল এলে এখানেই দেখা যাবে।</p>
+  <li>
+    <a class="file" href="test-download.txt" download aria-label="test-download.txt, টেক্সট ফাইল, ১ KB, ডাউনলোড">
+      <span class="name">test-download.txt</span>
+      <span class="meta">টেক্সট ফাইল · ১ KB</span>
+      <span class="btn" aria-hidden="true">ডাউনলোড</span>
+    </a>
   </li>
+
 </ul>
 
 <footer>
   <p>ডাউনলোডে সমস্যা হলে পদ্মলোচনের সাথে অন্য উপায়ে যোগাযোগ করুন।</p>
-  <p lang="en">Tap a file name to download it straight away. Each link starts the download by itself.</p>
+  <p lang="en">Tap a file name or the download button to download it straight away.</p>
 </footer>
 </body>
 </html>
